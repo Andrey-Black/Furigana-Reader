@@ -1,0 +1,44 @@
+.hg-panel {
+  --hg-panel-bg: #111112;
+  --hg-panel-opacity: 0.96;
+  --hg-text-color: #39E80D;
+  --hg-kanji-color: #39E80D;
+  --hg-furigana-color: #fff;
+  --hg-text-size: 15px;
+  --hg-ruby-size: 12px;
+
+  position: fixed;
+  z-index: 2147483647;
+  box-sizing: border-box;
+  min-width: 0;
+  width: fit-content;
+  max-width: 520px;
+  padding: 10px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 8px;
+  background: var(--hg-panel-bg);
+  opacity: var(--hg-panel-opacity);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+  line-height: 1.5;
+  font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+}
+
+.hg-content {
+  display: inline-block;
+  max-width: 100%;
+  color: var(--hg-text-color);
+  font-size: var(--hg-text-size);
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.hg-content .hg-ruby rb {
+  color: var(--hg-kanji-color);
+  font-weight: 700;
+}
+
+.hg-content .hg-ruby rt {
+  color: var(--hg-furigana-color);
+  font-size: var(--hg-ruby-size);
+  font-weight: 500;
+}

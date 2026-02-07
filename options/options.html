@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Furigana Reader Settings</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="page">
+      <h1>Furigana Reader Settings</h1>
+
+      <section class="panel">
+        <label class="row checkbox-row">
+          <input id="enabled" type="checkbox" />
+          <span>Extension enabled</span>
+        </label>
+
+        <label class="row">
+          <span>Panel background color</span>
+          <div class="color-group">
+            <input id="panelBackgroundColor" type="color" />
+            <output id="panelBackgroundColorValue" class="color-code"></output>
+          </div>
+        </label>
+
+        <label class="row">
+          <span>Panel opacity</span>
+          <div class="inline-group">
+            <input id="panelOpacity" type="range" min="25" max="100" step="1" />
+            <output id="panelOpacityValue"></output>
+          </div>
+        </label>
+
+        <label class="row">
+          <span>Plain text color</span>
+          <div class="color-group">
+            <input id="textColor" type="color" />
+            <output id="textColorValue" class="color-code"></output>
+          </div>
+        </label>
+
+        <label class="row">
+          <span>Kanji color</span>
+          <div class="color-group">
+            <input id="kanjiColor" type="color" />
+            <output id="kanjiColorValue" class="color-code"></output>
+          </div>
+        </label>
+
+        <label class="row">
+          <span>Furigana color</span>
+          <div class="color-group">
+            <input id="furiganaColor" type="color" />
+            <output id="furiganaColorValue" class="color-code"></output>
+          </div>
+        </label>
+
+        <label class="row">
+          <span>Plain text size</span>
+          <div class="inline-group">
+            <input id="textFontSize" type="range" min="10" max="40" step="1" />
+            <output id="textFontSizeValue"></output>
+          </div>
+        </label>
+
+        <label class="row">
+          <span>Furigana size</span>
+          <div class="inline-group">
+            <input id="rubyFontSize" type="range" min="8" max="36" step="1" />
+            <output id="rubyFontSizeValue"></output>
+          </div>
+        </label>
+
+        <label class="row">
+          <span>Maximum panel width</span>
+          <div class="inline-group">
+            <input id="maxWidth" type="range" min="220" max="960" step="10" />
+            <output id="maxWidthValue"></output>
+          </div>
+        </label>
+
+        <div class="buttons">
+          <button id="reset" type="button">Reset to defaults</button>
+        </div>
+      </section>
+
+      <section class="preview-wrap">
+        <h2>Preview</h2>
+        <div id="preview" class="preview">
+          <div id="previewContent" class="preview-content">
+            Select Japanese text with <ruby>漢字<rt>かんじ</rt></ruby> and the result will appear above it.
+          </div>
+        </div>
+      </section>
+
+      <p id="status" class="status"></p>
+    </main>
+
+    <script src="../common/config.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>
